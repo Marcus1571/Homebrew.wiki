@@ -1,4 +1,5 @@
 # Formulae
+```
 cask
 htop
 youtube-dl
@@ -6,8 +7,10 @@ speedtest-cli
 mas
 wget
 tree
+```
 
 # Casks
+```
 atom
 bitwarden
 cleanmymac
@@ -23,6 +26,7 @@ snagit
 spotify
 telegram
 whatsapp
+```
 
 
 
