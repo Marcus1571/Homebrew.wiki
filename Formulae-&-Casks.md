@@ -7,6 +7,9 @@ speedtest-cli
 mas
 wget
 tree
+imagemagick@6
+nmap
+geoip
 ```
 
 # Casks
@@ -26,6 +29,7 @@ snagit
 spotify
 telegram
 whatsapp
+iterm2
 ```
 
 
