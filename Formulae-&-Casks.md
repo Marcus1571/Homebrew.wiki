@@ -12,6 +12,8 @@ nmap
 geoip
 bitwarden-cli
 zsh
+tldr
+jq
 ```
 
 # Casks
