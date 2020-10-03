@@ -10,6 +10,8 @@ tree
 imagemagick@6
 nmap
 geoip
+bitwarden-cli
+zsh
 ```
 
 # Casks
@@ -31,6 +33,9 @@ telegram
 whatsapp
 iterm2
 ```
+
+# Powerlevel10k
+[https://github.com/romkatv/powerlevel10k](https://github.com/romkatv/powerlevel10k)
 
 
 
